@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linear Learn</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="logo">LL</div>
+      <div>
+        <h1 class="brand-title">Linear Learn</h1>
+        <p class="brand-tagline">Equations • Functions • Graphs</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-link is-active" data-page="home">Home</button>
+      <button class="nav-link" data-page="lessons">Lessons</button>
+      <button class="nav-link" data-page="practice">Practice</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HOME -->
+  <section id="page-practice" class="page">
+  <div class="page-title">
+    <h2>Practice</h2>
+    <p>Try solving problems.</p>
+  </div>
+
+  <!-- SCORE -->
+  <div class="scoreboard">
+    <div class="score-item">
+      <div class="score-label">Score</div>
+      <div id="scoreValue" class="score-value">0 / 0</div>
+    </div>
+
+    <div class="score-item">
+      <div class="score-label">Streak</div>
+      <div id="streakValue" class="score-value">0</div>
+    </div>
+  </div>
+
+  <!-- PROBLEMS GO HERE -->
+  <div id="problemContainer" class="problem-container"></div>
+</section>
+
+  <!-- LESSONS -->
+  <section id="page-lessons" class="page">
+    <div class="page-title">
+      <h2>Lessons</h2>
+      <p>Short explanations and examples.</p>
+    </div>
+
+    <div class="lesson-grid">
+
+      <div class="lesson-card">
+        <h3>Linear Equations</h3>
+        <p>Example: 2x + 3 = 11</p>
+        <ul>
+          <li>Subtract 3 → 2x = 8</li>
+          <li>Divide → x = 4</li>
+        </ul>
+      </div>
+
+      <div class="lesson-card">
+        <h3>Linear Functions</h3>
+        <p>y = mx + b</p>
+        <ul>
+          <li>m = slope</li>
+          <li>b = intercept</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="page-practice" class="page">
+    <div class="page-title">
+      <h2>Practice</h2>
+      <p>Try solving problems.</p>
+    </div>
+
+    <div class="problem">
+      <h3>Problem 1</h3>
+      <p class="math">2x + 3 = 11</p>
+
+      <div class="answer-row">
+        <input type="text" placeholder="Enter answer">
+        <button class="mini-btn primary">Check</button>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Made for beginners learning linear equations.</span>
+    <span class="muted">Simple • Clean • Practice</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
